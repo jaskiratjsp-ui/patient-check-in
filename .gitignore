@@ -1,0 +1,16 @@
+# Secrets: never share these
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Files your computer makes
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.claude/
+
+# The organizers' brief: the app doesn't need it
+Project 4 - Patient check-in/*.pdf

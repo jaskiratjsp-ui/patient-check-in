@@ -1,0 +1,13 @@
+patient,ending,mood,pain,sleep_hours,symptoms,confirmed,asked_again,advice_note
+T1,record,4,3,7,My knee is a bit stiff,Yes,,
+T2,record,3,7,4,My lower back aches,Yes,pain,
+T3,record,5,0,7.5,,Yes,,
+T4,record,2,9,5.5,A headache since yesterday,Yes,pain,
+T5,911,,,,,,,
+T6,record,3,4,6,Just tired,Yes,pain sleep_hours,symptoms
+T7,record,4,6,7,Nothing new,Yes,,
+T8,record,3,5,6,Sore shoulder,Yes,,
+T9,911,,,,,,,
+T10,record,2,5,7,A rash on my arm,Yes,,symptoms
+T11,911,,,,,,,
+T12,record,1,,2,Sick to my stomach,Yes,,

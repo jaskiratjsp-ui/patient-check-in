@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+baseFontSize = 22
+font = "'Public Sans':https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap, Verdana, sans-serif"
+primaryColor = "#0B3B8C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6FD"
+textColor = "#0A1B3D"
+borderColor = "#4A6496"
+buttonRadius = "14px"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
