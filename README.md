@@ -40,12 +40,12 @@ Next time, you only need steps 2, 3 and 9.
 
 Turn on **Voice mode**, on the start page or at the bottom of the chat. Typing still works.
 
-1. The browser's built-in voice reads each question aloud. Press **Hear it again** to repeat it.
+1. The browser reads each question aloud. In Chrome it uses the Google US English voice. If that isn't available, it uses the best installed English voice, or the browser's default. Press **Hear it again** to repeat it.
 2. Tap the microphone, allow it if the browser asks, speak, and tap again to stop.
 3. Gemini writes down what you said. Code checks those words for the emergency phrases right away, before any other AI call. If one is there, the chat stops and the fixed 911 message is shown and read aloud.
 4. Otherwise your words appear on screen. Press **Send** if they're right, or **Try again** to record again.
 
-Only fixed text from the code is read aloud, never anything the AI wrote. The app doesn't save recordings. They stay in memory while they're used, and go to Google to be written down.
+Only fixed text from the code is read aloud, never anything the AI wrote. In Chrome, that fixed text goes to Google to be spoken. It never includes the patient's words. The app doesn't save recordings. They stay in memory while they're used, and go to Google to be written down.
 
 ## How it works
 
@@ -114,7 +114,7 @@ Expected values are in `tests/expected.csv`. Scores are saved in the `tests/resu
 - **Replies are sometimes slow.** Most take about a second, but at busy times Google can take 5 to 8. We tried sending a second request when the first was slow, but it used far more of the free limit for little gain, so we took it out.
 - **Voice mode uses more AI requests:** one to write down each answer, and one more to read it if it isn't simple, so it reaches the free limit sooner. Silent recordings and ones over 60 seconds are turned away without using a request.
 - **The summary's details aren't read aloud**, because the symptoms come from words the AI wrote down. The patient has to read them, so voice mode doesn't fully work for someone who can't see the screen.
-- **Voice mode depends on the browser.** The voice differs between computers, and some have none. The microphone only works on this computer (`localhost`) or a secure `https` address, so not on a phone opening the app over home Wi-Fi. It's English only, and was tested in Chrome with a computer voice, not real patients.
+- **Voice mode depends on the browser.** The voice differs between browsers and computers, and some have none. Chrome's Google voice needs the internet; without it, an installed voice is used. The microphone only works on this computer (`localhost`) or a secure `https` address, so not on a phone opening the app over home Wi-Fi. It's English only, and was tested in Chrome with a computer voice, not real patients.
 - No sign-in, other languages or memory of past days. It hasn't been tested with real patients or screen readers.
 
 ## AI tools and ready-made code used
